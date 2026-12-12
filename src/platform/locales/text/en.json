@@ -7015,5 +7015,19 @@
   "Size": "Size",
   "Object Size": "Object Size",
   "Total Size": "Total Size",
-  "Live objects by type, largest first. Object Size is one object of the type, so totals of strings and arrays are estimates. Open the .gcdump file in PerfView or Visual Studio for paths to roots.": "Live objects by type, largest first. Object Size is one object of the type, so totals of strings and arrays are estimates. Open the .gcdump file in PerfView or Visual Studio for paths to roots."
+  "Live objects by type, largest first. Object Size is one object of the type, so totals of strings and arrays are estimates. Open the .gcdump file in PerfView or Visual Studio for paths to roots.": "Live objects by type, largest first. Object Size is one object of the type, so totals of strings and arrays are estimates. Open the .gcdump file in PerfView or Visual Studio for paths to roots.",
+  "Live Preview": "Live Preview",
+  "Toggle task": "Toggle task",
+  "Edit source": "Edit source",
+  "Rendering diagram…": "Rendering diagram…",
+  "Align left": "Align left",
+  "Align center": "Align center",
+  "Align right": "Align right",
+  "Insert Row": "Insert Row",
+  "Insert Column": "Insert Column",
+  "Delete Column": "Delete Column",
+  "Delete Table": "Delete Table",
+  "Edit table source": "Edit table source",
+  "Done editing source": "Done editing source",
+  "Table cell": "Table cell"
 }
